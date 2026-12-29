@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adam's Reading & Notes</title>
+    <!-- 引入美观的无衬线字体，营造极简阅读感 -->
+    <style>
+        :root {
+            --bg-color: #fdfdfd;
+            --text-color: #222222;
+            --link-color: #0056b3;
+            --link-hover: #000000;
+            --meta-color: #666666;
+            --border-color: #eaeaea;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem;
+        }
+
+        header {
+            margin-bottom: 3rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1.5rem;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin: 0 0 0.5rem 0;
+            letter-spacing: -0.5px;
+        }
+
+        .bio {
+            color: var(--meta-color);
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+        }
+
+        .post-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .post-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .post-date {
+            font-size: 0.85rem;
+            color: var(--meta-color);
+            display: inline-block;
+            width: 100px;
+        }
+
+        .post-link {
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 1.05rem;
+            font-weight: 500;
+            border-bottom: 1px solid var(--border-color);
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .post-link:hover {
+            color: var(--link-color);
+            border-color: var(--link-color);
+        }
+
+        .post-snippet {
+            font-size: 0.9rem;
+            color: var(--meta-color);
+            margin-top: 0.3rem;
+            margin-left: 0; /* 手机端自适应 */
+        }
+
+        footer {
+            margin-top: 4rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 1.5rem;
+            font-size: 0.85rem;
+            color: var(--meta-color);
+            display: flex;
+            justify-content: space-between;
+        }
+
+        footer a {
+            color: var(--meta-color);
+            text-decoration: underline;
+        }
+
+        /* 响应式调整 */
+        @media (min-width: 600px) {
+            .post-date {
+                margin-right: 1.5rem;
+            }
+            .post-snippet {
+                margin-left: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部个人简介 -->
+    <header>
+        <h1>Adam's Notes</h1>
+        <p class="bio">记录阅读、碎片思考与精选 Readwise 书摘。</p>
+    </header>
+
+    <!-- 主体文章与书摘列表 -->
+    <main>
+        <div class="section-title">精选书摘与文章</div>
+        
+        <ul class="post-list">
+            <!-- 第 1 条内容 -->
+            <li class="post-item">
+                <span class="post-date">2026-06-06</span>
+                <a href="https://readwise.io/your-share-url-here" class="post-link" target="_blank">这里是你的第一篇 Readwise 书摘标题</a>
+                <div class="post-snippet">这里可以写一句简短的摘录心得，或者留空不写。</div>
+            </li>
+
+            <!-- 第 2 条内容 -->
+            <li class="post-item">
+                <span class="post-date">2026-06-05</span>
+                <a href="https://readwise.io/your-share-url-here" class="post-link" target="_blank">这是第二本书的高亮摘录链接</a>
+                <div class="post-snippet">保持极简，只留纯粹的文字与思考。</div>
+            </li>
+
+            <!-- 你可以复制上面这段 <li>...</li> 不断往下加新的 -->
+        </ul>
+    </main>
+
+    <!-- 底部版权或社交链接 -->
+    <footer>
+        <span>Powered by Cloudflare Pages</span>
+        <a href="https://adamzhang.blog" target="_blank">Adam's Blog</a>
+    </footer>
+
+</body>
+</html>
